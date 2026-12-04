@@ -1,4 +1,4 @@
-package dev.nadeemsheikh.miniredis.store;
+package io.miniredis.store;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;
@@ -12,7 +12,7 @@ import java.util.function.LongSupplier;
 
 /**
  * The key space. NOT thread safe: like Redis, the server runs one command at a time
- * (see {@link dev.nadeemsheikh.miniredis.command.CommandProcessor}).
+ * (see {@link io.miniredis.command.CommandProcessor}).
  *
  * <p>Expiry works the Redis way, in two parts:
  * <ul>

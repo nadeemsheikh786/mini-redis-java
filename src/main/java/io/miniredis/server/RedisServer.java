@@ -1,9 +1,9 @@
-package dev.nadeemsheikh.miniredis.server;
+package io.miniredis.server;
 
-import dev.nadeemsheikh.miniredis.command.CommandProcessor;
-import dev.nadeemsheikh.miniredis.resp.Reply;
-import dev.nadeemsheikh.miniredis.resp.RespReader;
-import dev.nadeemsheikh.miniredis.resp.RespWriter;
+import io.miniredis.command.CommandProcessor;
+import io.miniredis.resp.Reply;
+import io.miniredis.resp.RespReader;
+import io.miniredis.resp.RespWriter;
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;
 import java.io.IOException;

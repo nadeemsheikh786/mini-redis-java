@@ -1,4 +1,4 @@
-package dev.nadeemsheikh.miniredis.store;
+package io.miniredis.store;
 
 /** Redis-style glob match for KEYS: *, ?, [abc], [^a], [a-z] and \ escapes, without regular expressions. */
 public final class Glob {

@@ -1,13 +1,13 @@
-package dev.nadeemsheikh.miniredis;
+package io.miniredis;
 
 import static org.junit.Assert.assertArrayEquals;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertThrows;
 
-import dev.nadeemsheikh.miniredis.resp.Reply;
-import dev.nadeemsheikh.miniredis.resp.RespReader;
-import dev.nadeemsheikh.miniredis.resp.RespWriter;
+import io.miniredis.resp.Reply;
+import io.miniredis.resp.RespReader;
+import io.miniredis.resp.RespWriter;
 import java.io.ByteArrayInputStream;
 import java.io.EOFException;
 import java.io.IOException;

@@ -1,4 +1,4 @@
-package dev.nadeemsheikh.miniredis.resp;
+package io.miniredis.resp;
 
 import java.io.BufferedInputStream;
 import java.io.EOFException;

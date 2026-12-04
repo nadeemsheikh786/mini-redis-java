@@ -1,9 +1,9 @@
-package dev.nadeemsheikh.miniredis;
+package io.miniredis;
 
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 
-import dev.nadeemsheikh.miniredis.store.Glob;
+import io.miniredis.store.Glob;
 import org.junit.Test;
 
 public class GlobTest {

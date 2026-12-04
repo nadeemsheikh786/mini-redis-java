@@ -1,11 +1,11 @@
-package dev.nadeemsheikh.miniredis;
+package io.miniredis;
 
 import static org.junit.Assert.assertEquals;
 
-import dev.nadeemsheikh.miniredis.command.CommandProcessor;
-import dev.nadeemsheikh.miniredis.resp.RespWriter;
-import dev.nadeemsheikh.miniredis.server.RedisServer;
-import dev.nadeemsheikh.miniredis.store.Database;
+import io.miniredis.command.CommandProcessor;
+import io.miniredis.resp.RespWriter;
+import io.miniredis.server.RedisServer;
+import io.miniredis.store.Database;
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
 import java.io.OutputStream;

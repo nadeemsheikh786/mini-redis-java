@@ -1,8 +1,8 @@
-package dev.nadeemsheikh.miniredis.command;
+package io.miniredis.command;
 
-import dev.nadeemsheikh.miniredis.persistence.CommandLog;
-import dev.nadeemsheikh.miniredis.resp.Reply;
-import dev.nadeemsheikh.miniredis.store.Database;
+import io.miniredis.persistence.CommandLog;
+import io.miniredis.resp.Reply;
+import io.miniredis.store.Database;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.util.ArrayDeque;

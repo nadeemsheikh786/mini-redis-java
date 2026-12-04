@@ -4,7 +4,7 @@ An experiment: a small Redis-compatible server in Java 21, built from scratch to
 inside. It speaks the real Redis protocol, so `redis-cli`, `redis-benchmark` and normal Redis client
 libraries can talk to it.
 
-Author: **Nadeem Sheikh**. License: MIT. No runtime dependencies (JUnit 4 for tests only).
+License: MIT. No runtime dependencies (JUnit 4 for tests only).
 
 ## What it does
 

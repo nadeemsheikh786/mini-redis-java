@@ -1,4 +1,4 @@
-package dev.nadeemsheikh.miniredis.persistence;
+package io.miniredis.persistence;
 
 import java.io.IOException;
 import java.util.List;

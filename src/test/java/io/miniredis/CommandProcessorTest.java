@@ -1,11 +1,11 @@
-package dev.nadeemsheikh.miniredis;
+package io.miniredis;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
 
-import dev.nadeemsheikh.miniredis.command.CommandProcessor;
-import dev.nadeemsheikh.miniredis.resp.Reply;
-import dev.nadeemsheikh.miniredis.store.Database;
+import io.miniredis.command.CommandProcessor;
+import io.miniredis.resp.Reply;
+import io.miniredis.store.Database;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -21,7 +21,7 @@ public class CommandProcessorTest {
 
     @Before
     public void setUp() {
-        p = new CommandProcessor(new Database(clock::get), new dev.nadeemsheikh.miniredis.persistence.CommandLog() {
+        p = new CommandProcessor(new Database(clock::get), new io.miniredis.persistence.CommandLog() {
             @Override
             public void append(List<String> command) {
                 logged.add(command);

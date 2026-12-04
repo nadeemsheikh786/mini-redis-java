@@ -1,11 +1,11 @@
-package dev.nadeemsheikh.miniredis;
+package io.miniredis;
 
 import static org.junit.Assert.assertEquals;
 
-import dev.nadeemsheikh.miniredis.command.CommandProcessor;
-import dev.nadeemsheikh.miniredis.persistence.AppendOnlyFile;
-import dev.nadeemsheikh.miniredis.resp.Reply;
-import dev.nadeemsheikh.miniredis.store.Database;
+import io.miniredis.command.CommandProcessor;
+import io.miniredis.persistence.AppendOnlyFile;
+import io.miniredis.resp.Reply;
+import io.miniredis.store.Database;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.StandardOpenOption;

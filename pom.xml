@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>dev.nadeemsheikh</groupId>
+    <groupId>io.miniredis</groupId>
     <artifactId>mini-redis</artifactId>
     <version>0.1.0</version>
     <name>mini-redis-java</name>
@@ -50,7 +50,7 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <mainClass>dev.nadeemsheikh.miniredis.Main</mainClass>
+                            <mainClass>io.miniredis.Main</mainClass>
                         </manifest>
                     </archive>
                 </configuration>

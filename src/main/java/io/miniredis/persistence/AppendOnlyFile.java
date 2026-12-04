@@ -1,8 +1,8 @@
-package dev.nadeemsheikh.miniredis.persistence;
+package io.miniredis.persistence;
 
-import dev.nadeemsheikh.miniredis.command.CommandProcessor;
-import dev.nadeemsheikh.miniredis.resp.RespReader;
-import dev.nadeemsheikh.miniredis.resp.RespWriter;
+import io.miniredis.command.CommandProcessor;
+import io.miniredis.resp.RespReader;
+import io.miniredis.resp.RespWriter;
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;
 import java.io.EOFException;

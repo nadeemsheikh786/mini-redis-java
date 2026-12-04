@@ -1,9 +1,9 @@
-package dev.nadeemsheikh.miniredis;
+package io.miniredis;
 
-import dev.nadeemsheikh.miniredis.command.CommandProcessor;
-import dev.nadeemsheikh.miniredis.persistence.AppendOnlyFile;
-import dev.nadeemsheikh.miniredis.server.RedisServer;
-import dev.nadeemsheikh.miniredis.store.Database;
+import io.miniredis.command.CommandProcessor;
+import io.miniredis.persistence.AppendOnlyFile;
+import io.miniredis.server.RedisServer;
+import io.miniredis.store.Database;
 import java.io.IOException;
 import java.net.InetAddress;
 import java.nio.file.Path;
